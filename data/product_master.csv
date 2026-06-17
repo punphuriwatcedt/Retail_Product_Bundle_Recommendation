@@ -1,0 +1,25 @@
+product_id,product_name,category,unit_price,product_taxonomies
+P001,Coffee,Drink,45,Drink
+P002,Cookie,Snack,35,Snack
+P003,Tea,Drink,40,Drink
+P004,Cake,Snack,55,Snack
+P005,Bread,Bakery,38,Bakery
+P006,Milk,Dairy,42,Dairy
+P007,Cereal,Grocery,95,Grocery
+P008,Yogurt,Dairy,35,Dairy
+P009,Shampoo,Personal Care,129,Personal Care
+P010,Conditioner,Personal Care,119,Personal Care
+P011,Soap,Personal Care,49,Personal Care
+P012,Toothpaste,Personal Care,69,Personal Care
+P013,Pasta,Grocery,65,Grocery
+P014,Tomato Sauce,Grocery,45,Grocery
+P015,Cheese,Dairy,89,Dairy
+P016,Olive Oil,Grocery,159,Grocery
+P017,Rice,Grocery,189,Grocery
+P018,Curry Paste,Grocery,39,Grocery
+P019,Coconut Milk,Grocery,32,Grocery
+P020,Instant Noodle,Grocery,18,Grocery
+P021,Tissue,Household,59,Household
+P022,Detergent,Household,139,Household
+P023,Softener,Household,129,Household
+P024,Dish Soap,Household,55,Household

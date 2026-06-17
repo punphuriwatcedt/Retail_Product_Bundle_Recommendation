@@ -1,0 +1,6 @@
+promotion_id,promotion_name,product_id,discount,start_date,end_date
+PR001,Coffee + Cookie Bundle,P001|P002,0.1,2026-01-01,2026-01-31
+PR002,Bread + Milk Bundle,P005|P006,0.08,2026-02-01,2026-02-28
+PR003,Hair Care Bundle,P009|P010,0.12,2026-03-01,2026-03-31
+PR004,Pasta Night Bundle,P013|P014|P015,0.15,2026-04-01,2026-04-30
+PR005,Home Care Bundle,P022|P023,0.1,2026-05-01,2026-05-31
